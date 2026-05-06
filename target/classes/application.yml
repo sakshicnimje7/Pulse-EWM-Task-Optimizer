@@ -1,0 +1,6 @@
+sap:
+  ewm:
+    enabled: false
+    destination-name: EWM_ODATA_DEST
+    service-path: /sap/opu/odata/sap/SCWM_R_WAREHOUSE_TASK_SRV
+    service-name: /SCWM/R_WAREHOUSE_TASK_SRV

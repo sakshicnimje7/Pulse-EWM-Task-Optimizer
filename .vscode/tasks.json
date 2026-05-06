@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run spring boot app",
+			"type": "shell",
+			"command": "Set-Location 'd:\\VEGAH\\Pulse'; $env:destinations='[{\"name\":\"EWM_ODATA_DEST\",\"url\":\"https://example.org\",\"authentication\":\"NoAuthentication\"}]'; .\\mvnw.cmd spring-boot:run",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
